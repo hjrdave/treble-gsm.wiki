@@ -1,4 +1,4 @@
-### V3 
+
 ### Why Global State?
 
 As React apps scale, managing state can become complicated and hard to maintain. Even though React.js manages local state well, when state needs to be shared amongst components, methods like prop-drilling and lifting up state must be used.  Prop-drilling causes huge performance issues as every component the prop passes (drills) through is re-rendered when state changes, and lifting up state to a parent component causes the component to have state that has nothing to do with that component, which makes it harder to manage state.
