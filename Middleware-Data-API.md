@@ -11,7 +11,7 @@ You can access the **Middleware** API from a Store Items `features` property.
 }
 ```
 
-####call
+#### call
 Fires as soon as state is dispatched. It is a non-blocking side effect.
 ```javascript
 features: {
@@ -19,7 +19,7 @@ features: {
 }
 ```
 
-####check
+#### check
 Fires as soon as state is dispatched. It returns a boolean value. If `true` the dispatch pipeline will continue. If `false` it will cancel and the Store will not be updated.
 ```javascript
 features: {
@@ -27,7 +27,7 @@ features: {
 }
 ```
 
-####process
+#### process
 Fires after the `check` middleware finishes. It takes a dispatch value and returns a new value. The new value will be updated to the Store.
 ```javascript
 features: {
@@ -35,7 +35,7 @@ features: {
 }
 ```
 
-####Data Object Properties
+#### Data Object Properties
 Each middleware function can recieve a data object with the dispatch value and other Store data properties.
 
 **dispatchValue** - Value dispatched from **SubscribeAPI** methods.
