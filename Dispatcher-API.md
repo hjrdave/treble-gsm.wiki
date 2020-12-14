@@ -71,5 +71,3 @@ Returns an array of all Store state keys.
 Store.getStateKeys();
 ```
 
->**V1.3 and down**  
-Versions prior to V2 use the `updateStore` utility function to manage state. For documentation on this go [here](/api/deprecated#update-store).
