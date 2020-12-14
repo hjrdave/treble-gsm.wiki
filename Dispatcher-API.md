@@ -5,67 +5,67 @@ You can access the **SubscribeAPI** object with the useTreble hook.
 const [StoreItems, StoreMethods] = useTreble();
 ```
 
-####Store.update
+#### Store.update
 This method is used to update a state value in the Store with a new value.
 ```javascript
 Store.update(action, dispatchValue, options?);
 ```
 
-####Store.edit
+#### Store.edit
 Update a single object in a state object array. Uses the `trebleKey` property to find the object and replace it with the updated one. (Must have the [Keys feature](https://treblegsm.org/api/managing-lists#statickeysfeature) set to true in the Store)
 ```javascript
 Store.edit(action, updatedStateObject);
 ```
 
-####Store.remove
+#### Store.remove
 Targets a value in a Store state array and removes it.
 ```javascript
 Store.remove(action, targetValue);
 ```
 
-####Store.removeBatch
+#### Store.removeBatch
 Removes an array of values from a Store state array.
 ```javascript
 Store.removeBatch(action, targetBatch);
 ```
 
-####Store.append
+#### Store.append
 Appends a state value to a Store state array.
 ```javascript
 Store.append(action, dispatchValue, options?);
 ```
 
-####Store.prepend
+#### Store.prepend
 Prepends a state value to a Store state array.
 ```javascript
 Store.prepend(action: string, dispatchValue, options?);
 ```
 
-####Store.orderBy
+#### Store.orderBy
 Orders a target property in ascending or descending order.
 ```javascript
 Store.orderBy(action, targetProperty, orderType: 'asc' | 'desc');
 ```
 
-####Store.toggle
+#### Store.toggle
 Takes the current boolean state of a Store state object and toggles boolean values back and forth.
 ```javascript
 Store.toggle(action, currentState);
 ```
 
-####Store.reset
+#### Store.reset
 Takes a state action and then resets the store value to its initial value.
 ```javascript
 Store.reset(action);
 ```
 
-####Store.getActions
+#### Store.getActions
 Returns an array of all Store actions.
 ```javascript
 Store.getActions();
 ```
 
-####Store.getStateKeys
+#### Store.getStateKeys
 Returns an array of all Store state keys.
 ```javascript
 Store.getStateKeys();
